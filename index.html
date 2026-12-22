@@ -85,9 +85,29 @@ footer h2{color:var(--text)}
  .card{padding:20px}
  .job{padding-left:16px}
 }
+
+#bg{position:fixed;inset:0;z-index:-1;opacity:.55}
+h1 .grad{background-size:200% auto;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin-top:10px;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite;color:var(--muted);font-weight:600}
+.marquee span{margin:0 18px;color:var(--accent)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.role::after{content:"▌";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+.term{background:#05080f;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:28px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem;text-align:left;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.term .dots span{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px}
+.term p{color:#b7f4dc;margin-top:8px;opacity:0;animation:linein .5s forwards}
+.term .cmd{color:var(--accent2)}
+@keyframes linein{to{opacity:1}}
+@media(max-width:640px){.term{font-size:.78rem}}
 </style>
 </head>
 <body>
+<canvas id="bg"></canvas>
 <nav><div class="wrap">
 <a class="logo" href="#">Aadish<span>.</span>Jain</a>
 <div class="links"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
@@ -103,6 +123,13 @@ footer h2{color:var(--text)}
 <a class="btn" href="https://www.linkedin.com/in/aadish0101/" target="_blank" rel="noopener">LinkedIn</a>
 <a class="btn" href="https://github.com/Aadish01" target="_blank" rel="noopener">GitHub</a>
 </div></div><img class="avatar" src="profile.jpg" alt="Aadish Jain"></div>
+<div class="term"><div class="dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
+<p style="animation-delay:.3s"><span class="cmd">$</span> whoami</p>
+<p style="animation-delay:1s">→ AI Engineer who ships production LLM systems</p>
+<p style="animation-delay:1.8s"><span class="cmd">$</span> stack --list</p>
+<p style="animation-delay:2.5s">→ RAG · Agents · FastAPI · NestJS · React · LLMOps</p>
+<p style="animation-delay:3.3s"><span class="cmd">$</span> status</p>
+<p style="animation-delay:4s">→ Immediate joiner · Bengaluru · Open to AI / FDE roles 🚀</p></div>
 <div class="stats">
 <div class="stat"><b>2 yrs</b><span>AI &amp; backend engineering</span></div>
 <div class="stat"><b>50K+</b><span>documents in production RAG system</span></div>
@@ -110,6 +137,7 @@ footer h2{color:var(--text)}
 <div class="stat"><b>4</b><span>domains: AI, backend, full-stack, LLMOps</span></div>
 </div>
 </div></header>
+<div class="marquee"><div>Generative AI<span>✦</span>RAG<span>✦</span>LLM Agents<span>✦</span>LangGraph<span>✦</span>Python<span>✦</span>FastAPI<span>✦</span>TypeScript<span>✦</span>Node.js<span>✦</span>NestJS<span>✦</span>React<span>✦</span>Next.js<span>✦</span>LLMOps<span>✦</span>Generative AI<span>✦</span>RAG<span>✦</span>LLM Agents<span>✦</span>LangGraph<span>✦</span>Python<span>✦</span>FastAPI<span>✦</span>TypeScript<span>✦</span>Node.js<span>✦</span>NestJS<span>✦</span>React<span>✦</span>Next.js<span>✦</span>LLMOps<span>✦</span></div></div>
 
 <section id="work"><div class="wrap">
 <p class="kicker">Experience</p><h2>Where I've worked</h2>
@@ -175,9 +203,30 @@ footer h2{color:var(--text)}
 </div>
 <p style="margin-top:26px;font-size:.88rem">© 2026 Aadish Jain</p>
 </div></footer>
+
 <script>
-const roles=["AI Engineer","Forward Deployed Engineer","Backend Engineer","Full-Stack Developer","LLMOps Engineer"];
-let i=0;setInterval(()=>{i=(i+1)%roles.length;document.getElementById('role').textContent=roles[i]},2200);
+// neural-network particle background
+const c=document.getElementById('bg'),x=c.getContext('2d');let W,H,pts=[];
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;const n=Math.min(80,Math.floor(W/16));pts=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45}))}
+size();addEventListener('resize',size);
+(function draw(){x.clearRect(0,0,W,H);for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;x.fillStyle='rgba(110,231,200,.8)';x.beginPath();x.arc(p.x,p.y,1.6,0,7);x.fill()}
+for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<120){x.strokeStyle=`rgba(122,167,255,${(1-d/120)*.28})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
+requestAnimationFrame(draw)})();
+// scroll reveal
+document.querySelectorAll('section,.card,.job,.stat').forEach(el=>el.classList.add('reveal'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// typing roles
+const roles2=["AI Engineer","Forward Deployed Engineer","Backend Engineer","Full-Stack Developer","LLMOps Engineer"];
+const el=document.getElementById('role');let ri=0,ci=roles2[0].length,del=false;
+(function type(){const word=roles2[ri];el.textContent=word.slice(0,ci);
+if(!del&&ci===word.length){del=true;return setTimeout(type,1600)}
+if(del&&ci===0){del=false;ri=(ri+1)%roles2.length;return setTimeout(type,350)}
+ci+=del?-1:1;setTimeout(type,del?38:75)})();
+</script>
+
+<script>
+document.querySelectorAll('.stat b').forEach(b=>{const m=b.textContent.match(/^(\d+)(.*)$/);if(!m)return;const end=+m[1],suf=m[2];let cur=0;const step=Math.max(1,Math.round(end/40));const t=setInterval(()=>{cur+=step;if(cur>=end){cur=end;clearInterval(t)}b.textContent=cur+suf},35)});
 </script>
 </body>
 </html>
