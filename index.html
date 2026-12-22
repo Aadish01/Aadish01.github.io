@@ -52,7 +52,14 @@ h2{font-size:1.75rem;margin-bottom:8px}
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
 footer{border-top:1px solid var(--line);margin-top:70px;padding:44px 0 54px;text-align:center;color:var(--muted)}
 footer h2{color:var(--text)}
-@media(max-width:640px){.links{display:none}header{padding-top:56px}}
+.hero{display:flex;gap:44px;align-items:center;flex-wrap:wrap}
+.hero-text{flex:1 1 480px}
+.avatar{width:230px;height:230px;border-radius:50%;object-fit:cover;padding:5px;background:linear-gradient(135deg,var(--accent),var(--accent2),#c084fc);box-shadow:0 0 60px rgba(122,167,255,.45);animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.card{transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.role{color:var(--accent);font-weight:700}
+@media(max-width:640px){.avatar{width:160px;height:160px}}{.links{display:none}header{padding-top:56px}}
 </style>
 </head>
 <body>
@@ -61,15 +68,16 @@ footer h2{color:var(--text)}
 <div class="links"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
 </div></nav>
 
-<header><div class="wrap">
+<header><div class="wrap"><div class="hero"><div class="hero-text">
 <span class="badge">● Bengaluru, India · Immediate Joiner</span>
 <h1>Hi, I'm Aadish Jain.<br>I build <span class="grad">AI systems</span> that ship.</h1>
+<p class="sub" style="margin-bottom:10px">I work as a <span class="role" id="role">AI Engineer</span></p>
 <p class="sub">AI &amp; Backend Engineer with 2 years of experience across Generative AI, RAG, LLM agents and full-stack product engineering — Python/FastAPI and TypeScript/Node.js backends, React/Next.js frontends, and production systems used by up to 10K users.</p>
 <div class="cta">
 <a class="btn primary" href="mailto:aadish.dev01@gmail.com">Get in touch</a>
 <a class="btn" href="https://www.linkedin.com/in/aadish0101/" target="_blank" rel="noopener">LinkedIn</a>
 <a class="btn" href="https://github.com/Aadish01" target="_blank" rel="noopener">GitHub</a>
-</div>
+</div></div><img class="avatar" src="profile.jpg" alt="Aadish Jain"></div>
 <div class="stats">
 <div class="stat"><b>2 yrs</b><span>AI &amp; backend engineering</span></div>
 <div class="stat"><b>50K+</b><span>documents in production RAG system</span></div>
@@ -112,7 +120,7 @@ footer h2{color:var(--text)}
 <div class="card"><h3>Enterprise Knowledge Assistant</h3><p>RAG assistant answering questions over 50K+ enterprise documents for up to 10K users, with agent tool calling, guardrails and evaluation pipelines.</p><div class="tags"><span class="tag">RAG</span><span class="tag">LangGraph</span><span class="tag">FastAPI</span><span class="tag">pgvector</span></div></div>
 <div class="card"><h3>Natural-Language Analytics Assistant</h3><p>Ask questions in plain English and get answers from data — LLM-driven query generation over a NestJS analytics backend.</p><div class="tags"><span class="tag">LLM Agents</span><span class="tag">NestJS</span><span class="tag">TypeScript</span></div></div>
 <div class="card"><h3>QR-Based Food Ordering System</h3><p>Full-stack MERN ordering platform: scan a QR code, browse the menu and place orders, with a complete backend and admin flow.</p><div class="tags"><span class="tag">MERN</span><span class="tag">MongoDB</span><span class="tag">Express</span><span class="tag">React</span></div><p style="margin-top:12px"><a href="https://github.com/Aadish01/Website" target="_blank" rel="noopener">View on GitHub →</a></p></div>
-<div class="card"><h3>AnimeStudio</h3><p>Full-stack web application built with modern JavaScript tooling, end to end — frontend, APIs and data layer.</p><div class="tags"><span class="tag">Full-Stack</span><span class="tag">JavaScript</span><span class="tag">Node.js</span></div></div>
+<div class="card"><h3>AnimeStudio</h3><p>Full-stack web application built with modern JavaScript tooling, end to end — frontend, APIs and data layer.</p><div class="tags"><span class="tag">Full-Stack</span><span class="tag">JavaScript</span><span class="tag">Node.js</span></div><p style="margin-top:12px"><a href="https://github.com/Aadish01/animestudio" target="_blank" rel="noopener">View on GitHub →</a></p></div>
 </div>
 </div></section>
 
@@ -142,5 +150,9 @@ footer h2{color:var(--text)}
 </div>
 <p style="margin-top:26px;font-size:.88rem">© 2026 Aadish Jain</p>
 </div></footer>
+<script>
+const roles=["AI Engineer","Forward Deployed Engineer","Backend Engineer","Full-Stack Developer","LLMOps Engineer"];
+let i=0;setInterval(()=>{i=(i+1)%roles.length;document.getElementById('role').textContent=roles[i]},2200);
+</script>
 </body>
 </html>
