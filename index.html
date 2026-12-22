@@ -118,6 +118,27 @@ h1 .grad{background-size:200% auto;animation:shine 4s linear infinite}
 @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 .badge{animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:0 0 18px rgba(110,231,200,.45)}}
+
+/* editorial, human-designed look */
+:root{--bg:#0b0b0d;--panel:#131316;--panel2:#1a1a1e;--text:#f2efe9;--muted:#a8a49b;--accent:#e8b34b;--accent2:#e8b34b;--line:#26262b}
+#bg{opacity:.14}
+#spot{display:none}
+h1{font-family:Georgia,'Times New Roman',serif;font-weight:500;letter-spacing:-.01em}
+h1 .grad{background:none;-webkit-text-fill-color:var(--accent);color:var(--accent);animation:none;font-style:italic}
+h2{font-family:Georgia,serif;font-weight:500}
+.avatar{padding:0;border:2px solid var(--line);background:none;box-shadow:0 24px 50px rgba(0,0,0,.5);animation:float 6s ease-in-out infinite}
+.badge{animation:none;color:var(--muted)}
+.badge::first-letter{color:var(--accent)}
+.btn.primary{background:var(--accent);color:#171205}
+.btn::after{display:none}
+.card:hover{border-color:#3a3a41;box-shadow:0 16px 36px rgba(0,0,0,.4)}
+.stat b{color:var(--text);font-family:Georgia,serif}
+.kicker{color:var(--accent)}
+.marquee span{color:var(--accent)}
+header{background-image:none;animation:none}
+.term{box-shadow:none}
+#progress{background:var(--accent)}
+.logo span{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -136,7 +157,7 @@ h1 .grad{background-size:200% auto;animation:shine 4s linear infinite}
 <a class="btn primary" href="mailto:aadish.dev01@gmail.com">Get in touch</a>
 <a class="btn" href="https://www.linkedin.com/in/aadish0101/" target="_blank" rel="noopener">LinkedIn</a>
 <a class="btn" href="https://github.com/Aadish01" target="_blank" rel="noopener">GitHub</a>
-<a class="btn" href="Aadish_Jain_AI_Engineer_Resume.pdf" target="_blank" rel="noopener">⬇ Download Resume</a>
+<a class="btn" href="Aadish_Jain_AI_Engineer_Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
 </div></div><img class="avatar" src="profile.jpg" alt="Aadish Jain"></div>
 <div class="term"><div class="dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
 <p style="animation-delay:.3s"><span class="cmd">$</span> whoami</p>
@@ -144,7 +165,7 @@ h1 .grad{background-size:200% auto;animation:shine 4s linear infinite}
 <p style="animation-delay:1.8s"><span class="cmd">$</span> stack --list</p>
 <p style="animation-delay:2.5s">→ RAG · Agents · FastAPI · NestJS · React · LLMOps</p>
 <p style="animation-delay:3.3s"><span class="cmd">$</span> status</p>
-<p style="animation-delay:4s">→ Immediate joiner · Bengaluru · Open to AI / FDE roles 🚀</p></div>
+<p style="animation-delay:4s">→ Immediate joiner · Bengaluru · Open to AI / FDE roles</p></div>
 <div class="stats">
 <div class="stat"><b>2 yrs</b><span>AI &amp; backend engineering</span></div>
 <div class="stat"><b>50K+</b><span>documents in production RAG system</span></div>
@@ -196,10 +217,10 @@ h1 .grad{background-size:200% auto;animation:shine 4s linear infinite}
 <p class="kicker">Skills</p><h2>Across domains</h2>
 <p class="lead">One engineer, multiple stacks — AI where it matters, solid backend underneath.</p>
 <div class="skills">
-<div class="card"><h3>🤖 AI / GenAI</h3><p>LLMs (OpenAI, Azure OpenAI, Claude, Gemini, Llama), RAG, LangChain, LangGraph, LLM agents, MCP / tool calling, prompt engineering, guardrails, LLM evals &amp; observability</p></div>
-<div class="card"><h3>⚙️ Backend</h3><p>Python, FastAPI, TypeScript, Node.js, NestJS, REST APIs, microservices, distributed systems, message queues, idempotency, system design, DSA</p></div>
-<div class="card"><h3>🖥️ Frontend</h3><p>React, Next.js, JavaScript, TypeScript, MERN stack</p></div>
-<div class="card"><h3>🗄️ Data &amp; DevOps</h3><p>PostgreSQL, pgvector, MongoDB, Redis, Docker, CI/CD, tracing, Jest</p></div>
+<div class="card"><h3>AI / GenAI</h3><p>LLMs (OpenAI, Azure OpenAI, Claude, Gemini, Llama), RAG, LangChain, LangGraph, LLM agents, MCP / tool calling, prompt engineering, guardrails, LLM evals &amp; observability</p></div>
+<div class="card"><h3>Backend</h3><p>Python, FastAPI, TypeScript, Node.js, NestJS, REST APIs, microservices, distributed systems, message queues, idempotency, system design, DSA</p></div>
+<div class="card"><h3>Frontend</h3><p>React, Next.js, JavaScript, TypeScript, MERN stack</p></div>
+<div class="card"><h3>Data &amp; DevOps</h3><p>PostgreSQL, pgvector, MongoDB, Redis, Docker, CI/CD, tracing, Jest</p></div>
 </div>
 </div></section>
 
@@ -215,7 +236,7 @@ h1 .grad{background-size:200% auto;animation:shine 4s linear infinite}
 <a class="btn primary" href="mailto:aadish.dev01@gmail.com">aadish.dev01@gmail.com</a>
 <a class="btn" href="https://www.linkedin.com/in/aadish0101/" target="_blank" rel="noopener">LinkedIn</a>
 <a class="btn" href="https://github.com/Aadish01" target="_blank" rel="noopener">GitHub</a>
-<a class="btn" href="Aadish_Jain_AI_Engineer_Resume.pdf" target="_blank" rel="noopener">⬇ Download Resume</a>
+<a class="btn" href="Aadish_Jain_AI_Engineer_Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
 </div>
 <p style="margin-top:26px;font-size:.88rem">© 2026 Aadish Jain</p>
 </div></footer>
