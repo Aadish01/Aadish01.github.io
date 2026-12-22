@@ -177,6 +177,41 @@ figure.me figcaption{font-family:'Comic Sans MS','Segoe Print',cursive;font-size
 .sticker{display:inline-block;background:#ffd23f;border:2px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:800;font-size:.82rem;transform:rotate(-2deg);box-shadow:3px 3px 0 var(--line);margin:6px 6px 0 0}
 .sticker.alt{background:#8be0c8;transform:rotate(2deg)}
 .sticker.hot{background:var(--accent);color:#fff;transform:rotate(-1deg)}
+
+/* midnight hills — dark, one of a kind */
+:root{--bg:#070812;--panel:rgba(255,255,255,.045);--panel2:rgba(255,255,255,.07);--text:#f4f3ee;--muted:#a7a5b8;--accent:#c9f16f;--accent2:#9d8cff;--line:rgba(255,255,255,.14)}
+body{background:var(--bg);background-image:radial-gradient(900px 480px at 85% -5%,rgba(157,140,255,.28),transparent 60%),radial-gradient(800px 420px at 5% 12%,rgba(201,241,111,.13),transparent 55%),radial-gradient(700px 500px at 50% 110%,rgba(64,224,208,.12),transparent 60%)}
+nav{background:rgba(7,8,18,.78);border-bottom:1px solid var(--line)}
+.logo,.links a{color:var(--text)}
+h1{color:var(--text)}
+h1 .grad{color:var(--accent);-webkit-text-fill-color:var(--accent)}
+header{position:relative}
+header::before{content:"AADISH";position:absolute;top:6px;left:50%;transform:translateX(-50%);font-family:Arial,sans-serif;font-weight:900;font-size:clamp(5rem,17vw,13rem);letter-spacing:.04em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.09);pointer-events:none;white-space:nowrap}
+.avatar{border-radius:999px 999px 26px 26px;border:2px solid rgba(255,255,255,.25);transform:rotate(2deg);box-shadow:14px 14px 0 rgba(201,241,111,.85)}
+figure.me figcaption{color:var(--muted)}
+.badge{background:var(--accent);color:#131a05;border:none;box-shadow:3px 3px 0 rgba(157,140,255,.9)}
+.btn{background:rgba(255,255,255,.05);color:var(--text);border:1.5px solid var(--line);box-shadow:none;backdrop-filter:blur(6px)}
+.btn.primary{background:var(--accent);color:#131a05;border-color:var(--accent)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.card,.stat{background:var(--panel);border:1px solid var(--line);box-shadow:none;backdrop-filter:blur(8px)}
+.card:hover{border-color:rgba(201,241,111,.55);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.stat:nth-child(odd){background:rgba(201,241,111,.10)}
+.stat b{color:var(--accent)}
+.tag{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--muted)}
+.job{border-left:3px solid var(--accent)}
+.meta{color:var(--accent2)}
+.kicker{color:var(--accent)}
+.marquee{background:var(--accent);transform:rotate(-1.2deg) scale(1.03)}
+.marquee div{color:#131a05}
+.marquee span{color:#5b4bc4}
+.sticker{background:#ffd23f;color:#171410;border:none;box-shadow:3px 3px 0 rgba(157,140,255,.9)}
+.sticker.alt{background:#8be0c8;color:#0c231c}
+.sticker.hot{background:#ff4a1c;color:#fff}
+.term{background:#05060f;border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+#bg{opacity:.5}
+#progress{background:linear-gradient(90deg,var(--accent),var(--accent2))}
+footer{border-top:1px solid var(--line)}
+a{color:var(--accent)}
 </style>
 </head>
 <body>
