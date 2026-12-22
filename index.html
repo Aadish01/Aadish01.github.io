@@ -104,10 +104,24 @@ h1 .grad{background-size:200% auto;animation:shine 4s linear infinite}
 .term .cmd{color:var(--accent2)}
 @keyframes linein{to{opacity:1}}
 @media(max-width:640px){.term{font-size:.78rem}}
+
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2),#c084fc);z-index:99}
+#spot{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(110,231,200,.10),transparent 65%);transform:translate(-50%,-50%);left:50%;top:30%}
+.card{transform-style:preserve-3d;will-change:transform}
+.avatar{animation:float 5s ease-in-out infinite,ring 6s linear infinite}
+@keyframes ring{to{filter:hue-rotate(40deg)}}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:btnshine 3.2s ease-in-out infinite}
+@keyframes btnshine{0%,60%{left:-80%}100%{left:130%}}
+.hero-text>*{animation:rise .8s ease both}
+.hero-text>*:nth-child(2){animation-delay:.12s}.hero-text>*:nth-child(3){animation-delay:.24s}.hero-text>*:nth-child(4){animation-delay:.36s}.hero-text>*:nth-child(5){animation-delay:.48s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.badge{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 18px rgba(110,231,200,.45)}}
 </style>
 </head>
 <body>
-<canvas id="bg"></canvas>
+<canvas id="bg"></canvas><div id="progress"></div><div id="spot"></div>
 <nav><div class="wrap">
 <a class="logo" href="#">Aadish<span>.</span>Jain</a>
 <div class="links"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
@@ -227,6 +241,17 @@ ci+=del?-1:1;setTimeout(type,del?38:75)})();
 
 <script>
 document.querySelectorAll('.stat b').forEach(b=>{const m=b.textContent.match(/^(\d+)(.*)$/);if(!m)return;const end=+m[1],suf=m[2];let cur=0;const step=Math.max(1,Math.round(end/40));const t=setInterval(()=>{cur+=step;if(cur>=end){cur=end;clearInterval(t)}b.textContent=cur+suf},35)});
+</script>
+
+<script>
+// scroll progress + spotlight + 3D tilt
+const bar=document.getElementById('progress'),spot=document.getElementById('spot');
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+addEventListener('pointermove',e=>{spot.style.left=e.clientX+'px';spot.style.top=e.clientY+'px'},{passive:true});
+document.querySelectorAll('.card').forEach(card=>{
+ card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(700px) rotateY(${px*10}deg) rotateX(${-py*10}deg) translateY(-5px)`});
+ card.addEventListener('pointerleave',()=>card.style.transform='');
+});
 </script>
 </body>
 </html>
