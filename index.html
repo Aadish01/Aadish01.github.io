@@ -139,6 +139,44 @@ header{background-image:none;animation:none}
 .term{box-shadow:none}
 #progress{background:var(--accent)}
 .logo span{color:var(--accent)}
+
+/* creative poster look */
+:root{--bg:#f4f0e6;--panel:#fffdf6;--panel2:#efe9da;--text:#171410;--muted:#5d574c;--accent:#ff4a1c;--accent2:#171410;--line:#171410}
+body{background:var(--bg);background-image:radial-gradient(#d8d0bd 1px,transparent 1px);background-size:22px 22px}
+nav{background:rgba(244,240,230,.92)}
+.logo{font-weight:900;text-transform:uppercase;letter-spacing:.02em}
+.links a{color:var(--text);font-weight:700}
+h1{font-family:Arial,Helvetica,sans-serif;font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:-.02em}
+h1 .grad{font-family:Georgia,serif;text-transform:none;color:var(--accent);-webkit-text-fill-color:var(--accent)}
+h2{font-family:Arial,Helvetica,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+.kicker{font-family:ui-monospace,Menlo,monospace;color:var(--accent)}
+.badge{background:var(--accent);color:#fff;border:2px solid var(--line);transform:rotate(-2deg);box-shadow:3px 3px 0 var(--line)}
+.avatar{border-radius:26px;border:3px solid var(--line);transform:rotate(3deg);box-shadow:10px 10px 0 var(--accent);animation:none}
+.btn{border:2px solid var(--line);border-radius:999px;background:var(--panel);color:var(--text);box-shadow:4px 4px 0 var(--line)}
+.btn.primary{background:var(--text);color:#f4f0e6}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--line)}
+.card,.stat{background:var(--panel);border:2px solid var(--line);border-radius:14px;box-shadow:6px 6px 0 var(--line)}
+.card:hover{border-color:var(--line);box-shadow:9px 9px 0 var(--accent)}
+.stat:nth-child(odd){background:#ffd23f}
+.stat b{font-family:Arial,sans-serif;font-weight:900;color:var(--text)}
+.tag{border:1.5px solid var(--line);background:var(--panel2);color:var(--text);font-weight:600}
+.job{border-left:4px solid var(--accent)}
+.meta{color:var(--accent)}
+.marquee{background:var(--text);color:#f4f0e6;border:none;transform:rotate(-1deg) scale(1.02)}
+.marquee div{color:#f4f0e6}
+.marquee span{color:#ffd23f}
+.term{border:2px solid var(--line);box-shadow:6px 6px 0 var(--line)}
+footer{border-top:2px solid var(--line)}
+#bg{opacity:.07}
+#progress{background:var(--accent)}
+a{color:var(--accent);font-weight:700}
+@media(max-width:640px){.avatar{transform:rotate(2deg)}h1{font-size:2.3rem}}
+
+figure.me{text-align:center}
+figure.me figcaption{font-family:'Comic Sans MS','Segoe Print',cursive;font-size:.95rem;color:var(--muted);transform:rotate(-2deg);margin-top:16px}
+.sticker{display:inline-block;background:#ffd23f;border:2px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:800;font-size:.82rem;transform:rotate(-2deg);box-shadow:3px 3px 0 var(--line);margin:6px 6px 0 0}
+.sticker.alt{background:#8be0c8;transform:rotate(2deg)}
+.sticker.hot{background:var(--accent);color:#fff;transform:rotate(-1deg)}
 </style>
 </head>
 <body>
@@ -158,7 +196,7 @@ header{background-image:none;animation:none}
 <a class="btn" href="https://www.linkedin.com/in/aadish0101/" target="_blank" rel="noopener">LinkedIn</a>
 <a class="btn" href="https://github.com/Aadish01" target="_blank" rel="noopener">GitHub</a>
 <a class="btn" href="Aadish_Jain_AI_Engineer_Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
-</div></div><img class="avatar" src="profile.jpg" alt="Aadish Jain"></div>
+</div></div><figure class="me"><img class="avatar" src="profile.jpg" alt="Aadish Jain"><figcaption>↑ that's me — somewhere in the hills, probably thinking about agents</figcaption></figure></div>
 <div class="term"><div class="dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
 <p style="animation-delay:.3s"><span class="cmd">$</span> whoami</p>
 <p style="animation-delay:1s">→ AI Engineer who ships production LLM systems</p>
@@ -229,6 +267,24 @@ header{background-image:none;animation:none}
 <div class="card"><h3>BE, Electronics &amp; Instrumentation (Minor in CS)</h3><p>IET DAVV, Indore · 2020 – 2024</p></div>
 </div></section>
 
+
+<section id="offclock"><div class="wrap">
+<p class="kicker">Off the clock</p><h2>Also this guy</h2>
+<p class="lead">The human behind the commits.</p>
+<div>
+<span class="sticker">Based in Bengaluru</span>
+<span class="sticker alt">Anime fan — built AnimeStudio</span>
+<span class="sticker hot">Night-owl builder</span>
+<span class="sticker alt">Hills &gt; malls</span>
+<span class="sticker">Ships fast, talks straight</span>
+<span class="sticker hot">Immediate joiner</span>
+</div>
+<div class="grid" style="margin-top:26px">
+<div class="card"><h3>Builder first</h3><p>Enterprise AI platform or a weekend full-stack idea — if it can be built, I would rather build it than talk about building it.</p></div>
+<div class="card"><h3>Many domains, one engineer</h3><p>GenAI, backend, full-stack, LLMOps — I like being the person who can own the whole thing, not just one slice of it.</p></div>
+<div class="card"><h3>Straight talker</h3><p>No fluff. Clear updates, honest timelines, and work that speaks louder than the pitch.</p></div>
+</div>
+</div></section>
 <footer id="contact"><div class="wrap">
 <h2>Let's build something intelligent.</h2>
 <p>Open to AI Engineer, Forward Deployed Engineer, Software Engineer and AI Ops roles.<br>Bengaluru-based · Immediate joiner</p>
