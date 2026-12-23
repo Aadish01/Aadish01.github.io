@@ -239,8 +239,8 @@ a{color:var(--accent)}
 <p style="animation-delay:4s">→ Immediate joiner · Bengaluru · Open to AI / FDE roles</p></div>
 <div class="stats">
 <div class="stat"><b>2 yrs</b><span>AI &amp; backend engineering</span></div>
-<div class="stat"><b>50K+</b><span>documents in production RAG system</span></div>
-<div class="stat"><b>10K</b><span>users served</span></div>
+<div class="stat"><b>10K</b><span>users on production RAG assistant</span></div>
+<div class="stat"><b>270+</b><span>automated tests on AnimeStudio</span></div>
 <div class="stat"><b>4</b><span>domains: AI, backend, full-stack, LLMOps</span></div>
 </div>
 </div></header>
@@ -253,9 +253,9 @@ a{color:var(--accent)}
 <h3>Associate System Analyst — Syvora</h3>
 <p class="meta">Oct 2024 – Jul 2026 · AI / Backend</p>
 <ul>
-<li>Built a RAG knowledge assistant over <b>50K+ documents</b> serving up to <b>10K users</b>, with LangChain/LangGraph agents, MCP tool calling and guardrails.</li>
-<li>Owned LLM quality: evaluations, observability and tracing to keep agent answers reliable in production.</li>
-<li>FastAPI + React/Next.js, client-facing; mentored 3 juniors.</li>
+<li>Built a RAG knowledge assistant used by up to <b>10K users</b> — hybrid search, reranking, cited answers and incremental indexing.</li>
+<li>LangGraph agents over internal APIs/databases with permission checks, human approval before data changes, and resumable checkpoints.</li>
+<li>Client-facing FastAPI + React/Next.js work, AWS serverless jobs (Lambda/CDK), LLM evals and guardrails; resolved 100+ tickets and mentored juniors.</li>
 </ul>
 <div class="tags"><span class="tag">Generative AI</span><span class="tag">RAG</span><span class="tag">LangChain / LangGraph</span><span class="tag">Python · FastAPI</span><span class="tag">React · Next.js</span><span class="tag">LLM Evals</span></div>
 </div>
@@ -274,20 +274,20 @@ a{color:var(--accent)}
 <section id="projects"><div class="wrap">
 <p class="kicker">Projects</p><h2>Things I've built</h2>
 <div class="grid">
-<div class="card"><h3>AnimeStudio</h3><p>My anime playground, built end to end.</p><div class="tags"><span class="tag">Full-Stack</span><span class="tag">JavaScript</span><span class="tag">Node.js</span></div><p style="margin-top:12px"><a href="https://github.com/Aadish01/animestudio" target="_blank" rel="noopener">View on GitHub →</a></p></div>
-<div class="card"><h3>Enterprise Knowledge Assistant</h3><p>RAG over 50K+ docs, 10K users, agents + evals.</p><div class="tags"><span class="tag">RAG</span><span class="tag">LangGraph</span><span class="tag">FastAPI</span><span class="tag">pgvector</span></div></div>
-<div class="card"><h3>Natural-Language Analytics Assistant</h3><p>Plain-English questions → answers from data.</p><div class="tags"><span class="tag">LLM Agents</span><span class="tag">NestJS</span><span class="tag">TypeScript</span></div></div>
-<div class="card"><h3>QR-Based Food Ordering System</h3><p>Scan, order, done — full MERN platform.</p><div class="tags"><span class="tag">MERN</span><span class="tag">MongoDB</span><span class="tag">Express</span><span class="tag">React</span></div><p style="margin-top:12px"><a href="https://github.com/Aadish01/Website" target="_blank" rel="noopener">View on GitHub →</a></p></div>
+<div class="card"><h3>AnimeStudio</h3><p>Script → animated episode: LLM planner, open-weight video/image/voice models, Temporal workflows on RunPod H100. A one-line edit reruns only 4 of 52 tasks.</p><div class="tags"><span class="tag">Python · FastAPI</span><span class="tag">Temporal</span><span class="tag">Next.js</span><span class="tag">270+ tests</span></div><p style="margin-top:12px"><a href="https://github.com/Aadish01/animestudio" target="_blank" rel="noopener">View on GitHub →</a></p></div>
+<div class="card"><h3>Hybrid Search RAG</h3><p>Pinecone vector + BM25 keyword search fused with Reciprocal Rank Fusion, Cohere reranking, cited answers via Claude.</p><div class="tags"><span class="tag">RAG</span><span class="tag">Pinecone</span><span class="tag">BM25</span><span class="tag">Reranking</span></div></div>
+<div class="card"><h3>Analytics Assistant</h3><p>Plain-English questions → SQL answers via MCP tools, with read-only access, timeouts and result limits.</p><div class="tags"><span class="tag">MCP</span><span class="tag">Text-to-SQL</span><span class="tag">NestJS</span></div></div>
+<div class="card"><h3>Incident Copilot</h3><p>LangGraph agent linking logs, deployments and runbooks through read-only tools for evidence-backed incident summaries.</p><div class="tags"><span class="tag">LangGraph</span><span class="tag">Agents</span><span class="tag">Observability</span></div></div>
 </div>
 </div></section>
 
 <section id="skills"><div class="wrap">
 <p class="kicker">Skills</p><h2>Across domains</h2>
 <div class="skills">
-<div class="card"><h3>AI / GenAI</h3><p>RAG, LangChain/LangGraph, agents, MCP, evals</p></div>
-<div class="card"><h3>Backend</h3><p>Python, FastAPI, TypeScript, NestJS, system design</p></div>
-<div class="card"><h3>Frontend</h3><p>React, Next.js, JavaScript, TypeScript, MERN stack</p></div>
-<div class="card"><h3>Data &amp; DevOps</h3><p>PostgreSQL, pgvector, MongoDB, Redis, Docker, CI/CD, tracing, Jest</p></div>
+<div class="card"><h3>AI / GenAI</h3><p>RAG, hybrid search, reranking, LangChain/LangGraph agents, MCP, guardrails, evals</p></div>
+<div class="card"><h3>Backend</h3><p>Python, FastAPI, TypeScript, NestJS, REST APIs, webhooks, system design</p></div>
+<div class="card"><h3>Frontend</h3><p>React, Next.js, JavaScript, TypeScript, streaming chat interfaces</p></div>
+<div class="card"><h3>Data &amp; DevOps</h3><p>PostgreSQL/pgvector, Pinecone, Redis, MongoDB, Temporal, AWS Lambda/CDK, Docker, CI/CD, LangSmith</p></div>
 </div>
 </div></section>
 
